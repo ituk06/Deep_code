@@ -1,0 +1,17 @@
+# База данных
+*.db
+*.sqlite3
+
+# Python кэш
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Логи и окружение Docker
+.env
+.idea/
+.vscode/
